@@ -112,7 +112,7 @@
       <div class="meta">
         Developer / Geliştirici: <strong>BA2 Labs</strong> &bull;
         Package / Paket: <code>com.ba2labs.soulreaper</code> &bull;
-        Last Updated / Son Güncelleme: 2026-12-22
+        Last Updated / Son Güncelleme: 2026-12-25
       </div>
       <nav class="lang-nav">
         <a href="#tr">Türkçe (Gizlilik Politikası)</a>
@@ -150,9 +150,11 @@
         Arena, Loncalar, Dünya Boss'u, sıralamalar, çevrimiçi özellik oylaması ve satın alma doğrulaması için Unity Gaming Services
         (kimlik doğrulama, Cloud Save, Cloud Code, Leaderboards) kullanılır. Bu hizmetler bir oyuncu kimliği oluşturur ve
         Google Play Games, Apple Game Center veya Apple ile Giriş hesabınıza bağlar. Saklanan veriler: oyuncu kimliği, görünen ad,
-        arena/lonca/baskın kaydınız, arkadaş kodunuz, arkadaş listeniz ve arkadaşlık istekleriniz, arkadaşlara gönderdiğiniz hediyeler,
+        arena/lonca/baskın kaydınız, arkadaş kodunuz, arkadaş listeniz ve arkadaşlık istekleriniz, engellediğiniz oyuncular, arkadaşlara gönderdiğiniz hediyeler,
         lonca içi sohbet mesajlarınız, verdiğiniz oylar ve satın alma doğrulama kayıtları (ürün kimliği, zaman ve satın alma belirtecinin/işleminin geri çevrilemeyen özeti).
-        Bu veriler yalnızca oyunun çevrimiçi özelliklerini çalıştırmak ve sahtekârlığı önlemek için kullanılır.
+        Uygunsuz bir adı veya sohbet mesajını bildirirseniz bildirimi kimin yaptığı ve hangi ad ya da oyuncu için yapıldığı da saklanır.
+        Yeterli sayıda bildirim alan ad sıfırlanabilir ve bir daha kullanılamaz; oyuncunun sohbeti geçici olarak kapatılabilir. Bildirimi kimin yaptığı diğer oyunculara gösterilmez.
+        Bu veriler yalnızca oyunun çevrimiçi özelliklerini çalıştırmak, oyuncuları uygunsuz içerikten korumak ve sahtekârlığı önlemek için kullanılır.
       </p>
       <p>
         <strong>Diğer oyuncuların gördükleri:</strong> çevrimiçi modlar açıldığında sıralamalardan, rakip listelerinden veya arkadaş kodunuzla
@@ -213,7 +215,10 @@
         ya da mükerrer işlem ve sahtekârlığı önleme gereksinimleri zorunlu kıldığı ölçüde, asgari satın alma kayıtları
         (ürün kimliği, işlem zamanı, sipariş kimliği ve satın alma belirtecinin geri çevrilemeyen özeti) oyun profilinizden ayrı tutulur;
         yalnızca ilgili yasal saklama yükümlülüğünün gerektirdiği süre boyunca korunur ve bu süre sona erdiğinde silinir veya anonimleştirilir.
-        Cihazınızdaki kayıt uygulamayı kaldırarak silinir; Google Kayıtlı Oyunlar kopyası Google hesabınızın Play Games ayarlarından silinebilir.
+        Kötüye kullanımı önlemek için hesabınıza bağlı teknik bir kimlikle şu kayıtlar da kalır: yasaklanan adlar, sohbet kapatma süresi, ad ve sohbet bildirimleri
+        ile günlük hak sayaçları. Bunlar olmasa hesabı silip yeniden açmak yasakları ve günlük sınırları kaldırırdı.
+        Cihazınızdaki kayıt oyundan silme adımıyla veya uygulamayı kaldırarak silinir. Google Play Games'e bağlıyken oyundan silme, Google Kayıtlı Oyunlar kopyasını da siler (sürüm 2.0.1 ve sonrası);
+        bu kopyayı Google hesabınızın Play Games ayarlarından da silebilirsiniz.
       </p>
 
       <h3>7. Çocukların Gizliliği</h3>
@@ -268,9 +273,11 @@
         The Arena, Guilds, World Boss, leaderboards, online feature voting and purchase verification run on Unity Gaming Services
         (Authentication, Cloud Save, Cloud Code, Leaderboards). These services create a player ID linked to your Google Play Games,
         Apple Game Center, or Sign in with Apple account. Stored data: player ID, display name, Arena/Guild/Boss records,
-        your friend code, friend list, friend requests and gifts sent to friends, your guild chat messages, votes you cast,
-        and purchase verification records (product ID, time, and a one-way hash of the purchase token/transaction). This data is used only
-        to operate online features and prevent fraud.
+        your friend code, friend list, friend requests, players you blocked, gifts sent to friends, your guild chat messages, votes you cast,
+        and purchase verification records (product ID, time, and a one-way hash of the purchase token/transaction). If you report an
+        offensive name or chat message, we also store who sent the report and which name or player it is about. A name with enough reports
+        can be reset and cannot be used again, and the player's chat can be turned off for a time. Other players never see who sent a report.
+        This data is used only to operate online features, protect players from offensive content and prevent fraud.
       </p>
       <p>
         <strong>What other players see:</strong> once the online modes are open, anyone who opens your player profile from a ranking, an opponent
@@ -328,8 +335,10 @@
         <strong>Limited separate records:</strong> only where required by applicable accounting, tax, or other legal obligations, or to prevent
         duplicate fulfillment and fraud, minimal purchase records (product ID, timestamp, order ID, and a one-way hash of the purchase token)
         are kept separately from your deleted game profile, retained only for as long as those legal obligations apply, and deleted or anonymized
-        once they no longer apply. The save on your device is deleted by uninstalling the game; the Google Saved Games copy can be deleted
-        from your Google account's Play Games settings.
+        once they no longer apply. To prevent abuse, these records also stay under a technical ID tied to your account: banned names,
+        the end time of a chat mute, name and chat reports, and daily limit counters. Without them, deleting and reopening an account would lift bans and daily limits.
+        The save on your device is deleted by the in-game deletion or by uninstalling the game. While you are signed in to Google Play Games, the in-game
+        deletion also deletes the Google Saved Games copy (version 2.0.1 and later); you can also delete that copy in your Google account's Play Games settings.
       </p>
 
       <h3>7. Children's Privacy</h3>
